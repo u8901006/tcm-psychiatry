@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>TCM Psychiatry · 中醫精神醫學文獻日報 · 2026年12月3日</title>
+<meta name="description" content="2026年12月3日 中醫精神醫學文獻日報，由 AI 自動彙整 PubMed 最新論文"/>
+<style>
+  :root { --bg: #f6f1e8; --surface: #fffaf2; --line: #d8c5ab; --text: #2b2118; --muted: #766453; --accent: #8c4f2b; --accent-soft: #ead2bf; --card-bg: color-mix(in srgb, var(--surface) 92%, white); }
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: radial-gradient(circle at top, #fff6ea 0, var(--bg) 55%, #ead8c6 100%); color: var(--text); font-family: "Noto Sans TC", "PingFang TC", "Helvetica Neue", Arial, sans-serif; min-height: 100vh; overflow-x: hidden; }
+  .container { position: relative; z-index: 1; max-width: 880px; margin: 0 auto; padding: 60px 32px 80px; }
+  header { display: flex; align-items: center; gap: 16px; margin-bottom: 52px; animation: fadeDown 0.6s ease both; }
+  .logo { width: 48px; height: 48px; border-radius: 14px; background: var(--accent); display: flex; align-items: center; justify-content: center; font-size: 22px; flex-shrink: 0; box-shadow: 0 4px 20px rgba(140,79,43,0.25); }
+  .header-text h1 { font-size: 22px; font-weight: 700; color: var(--text); letter-spacing: -0.3px; }
+  .header-meta { display: flex; gap: 8px; margin-top: 6px; flex-wrap: wrap; align-items: center; }
+  .badge { display: inline-block; padding: 3px 10px; border-radius: 20px; font-size: 11px; letter-spacing: 0.3px; }
+  .badge-date { background: var(--accent-soft); border: 1px solid var(--line); color: var(--accent); }
+  .badge-count { background: rgba(140,79,43,0.06); border: 1px solid var(--line); color: var(--muted); }
+  .badge-source { background: transparent; color: var(--muted); font-size: 11px; padding: 0 4px; }
+  .summary-card { background: var(--card-bg); border: 1px solid var(--line); border-radius: 24px; padding: 28px 32px; margin-bottom: 32px; box-shadow: 0 20px 60px rgba(61,36,15,0.06); animation: fadeUp 0.5s ease 0.1s both; }
+  .summary-card h2 { font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: 1.6px; color: var(--accent); margin-bottom: 16px; }
+  .summary-text { font-size: 15px; line-height: 1.8; color: var(--text); }
+  .section { margin-bottom: 36px; animation: fadeUp 0.5s ease both; }
+  .section-title { display: flex; align-items: center; gap: 10px; font-size: 17px; font-weight: 700; color: var(--text); margin-bottom: 16px; padding-bottom: 12px; border-bottom: 1px solid var(--line); }
+  .section-icon { width: 28px; height: 28px; border-radius: 8px; display: flex; align-items: center; justify-content: center; font-size: 14px; flex-shrink: 0; background: var(--accent-soft); }
+  .news-card { background: var(--card-bg); border: 1px solid var(--line); border-radius: 24px; padding: 22px 26px; margin-bottom: 12px; box-shadow: 0 8px 30px rgba(61,36,15,0.04); transition: background 0.2s, border-color 0.2s, transform 0.2s; }
+  .news-card:hover { transform: translateY(-2px); box-shadow: 0 12px 40px rgba(61,36,15,0.08); }
+  .news-card.featured { border-left: 3px solid var(--accent); }
+  .news-card.featured:hover { border-color: var(--accent); }
+  .card-header { display: flex; align-items: center; gap: 8px; margin-bottom: 10px; }
+  .rank-badge { background: var(--accent); color: #fff7f0; font-weight: 700; font-size: 12px; padding: 2px 8px; border-radius: 6px; }
+  .emoji-icon { font-size: 18px; }
+  .card-header-row { display: flex; align-items: center; gap: 8px; margin-bottom: 8px; }
+  .emoji-sm { font-size: 14px; }
+  .news-card h3 { font-size: 15px; font-weight: 600; color: var(--text); margin-bottom: 8px; line-height: 1.5; }
+  .journal-source { font-size: 12px; color: var(--accent); margin-bottom: 8px; opacity: 0.8; }
+  .news-card p { font-size: 13.5px; line-height: 1.75; color: var(--muted); }
+  .card-footer { margin-top: 12px; display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+  .tag { padding: 2px 9px; background: var(--accent-soft); border-radius: 999px; font-size: 11px; color: var(--accent); }
+  .news-card a { font-size: 12px; color: var(--accent); text-decoration: none; opacity: 0.7; margin-left: auto; }
+  .news-card a:hover { opacity: 1; }
+  .utility-high { color: #5a7a3a; font-size: 11px; font-weight: 600; padding: 2px 8px; background: rgba(90,122,58,0.1); border-radius: 4px; }
+  .utility-mid { color: #9f7a2e; font-size: 11px; font-weight: 600; padding: 2px 8px; background: rgba(159,122,46,0.1); border-radius: 4px; }
+  .utility-low { color: var(--muted); font-size: 11px; font-weight: 600; padding: 2px 8px; background: rgba(118,100,83,0.08); border-radius: 4px; }
+  .utility-sm { font-size: 10px; }
+  .pico-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 12px; padding: 12px; background: rgba(255,253,249,0.8); border-radius: 14px; border: 1px solid var(--line); }
+  .pico-item { display: flex; gap: 8px; align-items: baseline; }
+  .pico-label { font-size: 10px; font-weight: 700; color: #fff7f0; background: var(--accent); padding: 2px 6px; border-radius: 4px; flex-shrink: 0; }
+  .pico-text { font-size: 12px; color: var(--muted); line-height: 1.4; }
+  .keywords-section { margin-bottom: 36px; }
+  .keywords { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
+  .keyword { padding: 5px 14px; background: var(--accent-soft); border: 1px solid var(--line); border-radius: 20px; font-size: 12px; color: var(--accent); cursor: default; transition: background 0.2s; }
+  .keyword:hover { background: rgba(140,79,43,0.18); }
+  .topic-section { margin-bottom: 36px; }
+  .topic-row { display: flex; align-items: center; gap: 10px; margin-bottom: 8px; }
+  .topic-name { font-size: 13px; color: var(--muted); width: 100px; flex-shrink: 0; text-align: right; }
+  .topic-bar-bg { flex: 1; height: 8px; background: var(--line); border-radius: 4px; overflow: hidden; }
+  .topic-bar { height: 100%; background: linear-gradient(90deg, var(--accent), #c47a4a); border-radius: 4px; transition: width 0.6s ease; }
+  .topic-count { font-size: 12px; color: var(--accent); width: 24px; }
+  .links-banner { margin-top: 48px; display: flex; flex-direction: column; gap: 12px; animation: fadeUp 0.5s ease 0.4s both; }
+  .banner-link { display: flex; align-items: center; gap: 14px; padding: 18px 24px; background: var(--card-bg); border: 1px solid var(--line); border-radius: 24px; text-decoration: none; color: var(--text); transition: all 0.2s; box-shadow: 0 8px 30px rgba(61,36,15,0.04); }
+  .banner-link:hover { border-color: var(--accent); transform: translateY(-2px); box-shadow: 0 12px 40px rgba(61,36,15,0.08); }
+  .banner-icon { font-size: 28px; flex-shrink: 0; }
+  .banner-name { font-size: 15px; font-weight: 700; color: var(--text); flex: 1; }
+  .banner-arrow { font-size: 18px; color: var(--accent); font-weight: 700; }
+  footer { margin-top: 32px; padding-top: 22px; border-top: 1px solid var(--line); font-size: 11.5px; color: var(--muted); display: flex; justify-content: space-between; animation: fadeUp 0.5s ease 0.5s both; }
+  footer a { color: var(--muted); text-decoration: none; }
+  footer a:hover { color: var(--accent); }
+  @keyframes fadeDown { from { opacity: 0; transform: translateY(-16px); } to { opacity: 1; transform: translateY(0); } }
+  @keyframes fadeUp { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: translateY(0); } }
+  @media (max-width: 600px) { .container { padding: 36px 18px 60px; } .summary-card, .news-card { padding: 20px 18px; } .pico-grid { grid-template-columns: 1fr; } footer { flex-direction: column; gap: 6px; text-align: center; } .topic-name { width: 70px; font-size: 11px; } }
+</style>
+</head>
+<body>
+<div class="container">
+  <header>
+    <div class="logo">🌿</div>
+    <div class="header-text">
+      <h1>TCM Psychiatry · 中醫精神醫學文獻日報</h1>
+      <div class="header-meta">
+        <span class="badge badge-date">📅 2026年12月3日</span>
+        <span class="badge badge-count">📊 10 篇文獻</span>
+        <span class="badge badge-source">Powered by PubMed + NVIDIA AI</span>
+      </div>
+    </div>
+  </header>
+
+  <div class="summary-card">
+    <h2>📋 今日文獻趨勢</h2>
+    <p class="summary-text">今日文獻集中探討睡眠剝奪對情緒認知的防護機制、中醫藥輔助牙科治療、以及線上身心介入對情緒的影響。雖然傳統中醫公式與針灸在情緒與神經系統的調節中展現潛力，但仍有大量非精神神經領域研究混入，整體趨勢為「中醫精神藥理與現代在線介入」的交叉驗證。</p>
+  </div>
+
+  <div class='section'><div class='section-title'><span class='section-icon'>⭐</span>今日精選 TOP Picks</div>
+        <div class="news-card featured">
+          <div class="card-header">
+            <span class="rank-badge">#1</span>
+            <span class="emoji-icon">🧠</span>
+            <span class="utility-mid">中實用性</span>
+          </div>
+          <h3>Xiaoyao Pill 防止急性睡眠剝奪引起的情緒與認知功能障礙</h3>
+          <p class="journal-source">Journal of ethnopharmacology &middot; Xiaoyao Pill prevents emotional and cognitive dysfunction caused by acute sleep deprivation in association with serotonergic regulation in the raphe nuclei.</p>
+          <p>Xiaoyao San (Free and Easy Wanderer) 作為經典中藥方劑，在小鼠模型中展現出在睡眠剝奪誘發的情緒崩潰與認知衰退中具有預防與治療效果，其機制涉及腦幹 raphe nuclei 內的血清素調節，具潛力作為睡眠不足人群的情緒防護方劑。</p>
+          
+            <div class="pico-grid">
+              <div class="pico-item"><span class="pico-label">P</span><span class="pico-text">小鼠模型（急性睡眠剝奪）</span></div>
+              <div class="pico-item"><span class="pico-label">I</span><span class="pico-text">夏藥丸（Xiaoyao Pill）</span></div>
+              <div class="pico-item"><span class="pico-label">C</span><span class="pico-text">未處理對照組</span></div>
+              <div class="pico-item"><span class="pico-label">O</span><span class="pico-text">預防情緒與認知功能障礙；調節 raphe nuclei 血清素系統</span></div>
+            </div>
+          <div class="card-footer">
+            <span class="tag">中草藥</span><span class="tag">抑鬱症</span><span class="tag">認知障礙</span><span class="tag">睡眠醫學</span><span class="tag">血清素</span><span class="tag">PICO</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/43126453/" target="_blank">閱讀原文 →</a>
+          </div>
+        </div>
+        <div class="news-card featured">
+          <div class="card-header">
+            <span class="rank-badge">#2</span>
+            <span class="emoji-icon">🦴</span>
+            <span class="utility-high">高實用性</span>
+          </div>
+          <h3>傳統中醫穴位按揉結合量身定制太極拳對腰椎椎間盤突患者的臨床效果</h3>
+          <p class="journal-source">Complementary medicine research &middot; Effects of Traditional Chinese Acupoint Massage Combined with Tailored Tai Chi on Low Back Pain in Patients with Lumbar Disc Herniation: A Randomized Controlled Trial.</p>
+          <p>傳統中醫穴位按揉搭配量身定制的太極拳，對腰椎椎間盤突患者的疼痛、殘障與生活品質有顯著改善，顯示出中醫身心介入在骨醫領域的臨床效益，作為非侵入性疼痛管理的有力選項。</p>
+          
+            <div class="pico-grid">
+              <div class="pico-item"><span class="pico-label">P</span><span class="pico-text">腰椎椎間盤突伴腰痛患者</span></div>
+              <div class="pico-item"><span class="pico-label">I</span><span class="pico-text">傳統中醫穴位按揉 + 量身定制太極拳</span></div>
+              <div class="pico-item"><span class="pico-label">C</span><span class="pico-text">傳統中醫穴位按揉 單一對照組</span></div>
+              <div class="pico-item"><span class="pico-label">O</span><span class="pico-text">主要：Oswestry Disability Index（功能障礙指數）；次視：視覺模擬量尺（疼痛）與 SF-36 體質量表</span></div>
+            </div>
+          <div class="card-footer">
+            <span class="tag">中西整合</span><span class="tag">推拿</span><span class="tag">氣功/太極</span><span class="tag">疼痛管理</span><span class="tag">隨機對照試驗</span><span class="tag">PICO</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/43122944/" target="_blank">閱讀原文 →</a>
+          </div>
+        </div>
+        <div class="news-card featured">
+          <div class="card-header">
+            <span class="rank-badge">#3</span>
+            <span class="emoji-icon">💻</span>
+            <span class="utility-high">高實用性</span>
+          </div>
+          <h3>線上身心介入（BBM）對成人抑鬱症狀的效果比較</h3>
+          <p class="journal-source">Internet interventions &middot; Comparing a body-oriented and a cognitive online intervention for adults with depressive symptoms: A three-arm randomized controlled trial.</p>
+          <p>Body, Breath and Mind (BBM) 這種結合氣功練習、行為啟動與身體認知的線上介入，其效果與認知行為治療類應用程式（MoodGym）相近，都顯著優於等待名單對照，提供了一種新的、易得的數位心理療癒選項，特別是強調身體層面的調節機制。</p>
+          
+            <div class="pico-grid">
+              <div class="pico-item"><span class="pico-label">P</span><span class="pico-text">具有抑鬱症狀的成年人</span></div>
+              <div class="pico-item"><span class="pico-label">I</span><span class="pico-text">身體導向線上介入（BBM）</span></div>
+              <div class="pico-item"><span class="pico-label">C</span><span class="pico-text">認知行為治療類應用程式（MoodGym）與等待名單對照</span></div>
+              <div class="pico-item"><span class="pico-label">O</span><span class="pico-text">主要：患健康問卷-9（PHQ-9）評估的抑鬱症嚴重度；次視：生活品質</span></div>
+            </div>
+          <div class="card-footer">
+            <span class="tag">網絡藥理學</span><span class="tag">氣功/太極</span><span class="tag">抑鬱症</span><span class="tag">線上介入</span><span class="tag">隨機對照試驗</span><span class="tag">PICO</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/42959325/" target="_blank">閱讀原文 →</a>
+          </div>
+        </div>
+        <div class="news-card featured">
+          <div class="card-header">
+            <span class="rank-badge">#4</span>
+            <span class="emoji-icon">🦷</span>
+            <span class="utility-mid">中實用性</span>
+          </div>
+          <h3>牙科成人患者呕吐反射管理系統性回顧</h3>
+          <p class="journal-source">Journal of oral rehabilitation &middot; Management of Gag Reflex in Adult Dental Patients: A Systematic Review of Randomized Controlled Trials.</p>
+          <p>系統性回顧整理了藥物與非藥物介入呕吐反射的證據，雖非核心精神醫學議題，但呕吐反射在精神科門診（如飲食障礙、重度焦慮）中常見，文獻中提到的認知行為療法與鍼灸等中醫介入值得精神科醫師關注作為輔助管理策略。</p>
+          
+            <div class="pico-grid">
+              <div class="pico-item"><span class="pico-label">P</span><span class="pico-text">成人牙科患者</span></div>
+              <div class="pico-item"><span class="pico-label">I</span><span class="pico-text">呕吐反射管理介入（含中醫鍼灸、認知行為療法）</span></div>
+              <div class="pico-item"><span class="pico-label">C</span><span class="pico-text">標準牙科治療或安慰劑</span></div>
+              <div class="pico-item"><span class="pico-label">O</span><span class="pico-text">有效降低呕吐反射頻次，改善治療耐受度</span></div>
+            </div>
+          <div class="card-footer">
+            <span class="tag">中草藥</span><span class="tag">精神-腸腦軸</span><span class="tag">系統性回顧</span><span class="tag">安全性</span><span class="tag">PICO</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/43120984/" target="_blank">閱讀原文 →</a>
+          </div>
+        </div>
+        <div class="news-card featured">
+          <div class="card-header">
+            <span class="rank-badge">#5</span>
+            <span class="emoji-icon">🤖</span>
+            <span class="utility-mid">中實用性</span>
+          </div>
+          <h3>高血壓伴情緒合併之中醫知識圖構建與評估研究</h3>
+          <p class="journal-source">JMIR medical informatics &middot; Traditional Chinese Medicine Knowledge Graph for Hypertension With Emotional Comorbidity: Development and Blinded Question-Answering Evaluation Study.</p>
+          <p>利用人工智能建構中醫高血壓伴情緒合併（焦慮、憂鬱、失眠）的知識圖譜，展現了中醫理論數位化與大型語言模型整合的可能性，為中醫精神病學的知識檢索與證候歸類提供了新工具。</p>
+          
+            <div class="pico-grid">
+              <div class="pico-item"><span class="pico-label">P</span><span class="pico-text">高血壓伴情緒合併患者</span></div>
+              <div class="pico-item"><span class="pico-label">I</span><span class="pico-text">中醫知識圖構建與 AI 問答系統</span></div>
+              <div class="pico-item"><span class="pico-label">C</span><span class="pico-text">傳統文獻檢索方式</span></div>
+              <div class="pico-item"><span class="pico-label">O</span><span class="pico-text">知識圖在問答任務中展現增量效益，組織情緒合併中醫證候模型更完善</span></div>
+            </div>
+          <div class="card-footer">
+            <span class="tag">中西整合</span><span class="tag">文化精神醫學</span><span class="tag">知識圖譜</span><span class="tag">AI醫學</span><span class="tag">情緒合併</span><span class="tag">PICO</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/43118486/" target="_blank">閱讀原文 →</a>
+          </div>
+        </div></div>
+
+  <div class='section'><div class='section-title'><span class='section-icon'>📚</span>其他值得關注的文獻</div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="emoji-sm">💚</span>
+            <span class="utility-mid utility-sm">中</span>
+          </div>
+          <h3>比較身體導向與認知線上介入成人抑鬱症研究</h3>
+          <p class="journal-source">Internet interventions</p>
+          <p>本研究為三臂隨機對照試驗，比較身體導向介入（BBM）與認知行為治療類應用程式（MoodGym）與等待名單對照在成人抑鬱症上的效果差異，結果顯示兩種介入均優於對照，但兩者間無顯著差異，身體介入作為新選項具有潛力。</p>
+          <div class="card-footer">
+            <span class="tag">抑鬱症</span><span class="tag">線上介入</span><span class="tag">隨機對照試驗</span><span class="tag">氣功/太極</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/42959325/" target="_blank">PubMed →</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="emoji-sm">🧠</span>
+            <span class="utility-mid utility-sm">中</span>
+          </div>
+          <h3>Xiaoyao Pill 防止急性睡眠剝奪引起的情緒與認知功能障礙</h3>
+          <p class="journal-source">Journal of ethnopharmacology</p>
+          <p>重複收錄的核心研究，已在 top_picks 中首次呈現，此處僅作備註其研究重要性。</p>
+          <div class="card-footer">
+            <span class="tag">中草藥</span><span class="tag">抑鬱症</span><span class="tag">認知障礙</span><span class="tag">睡眠醫學</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/43126453/" target="_blank">PubMed →</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="emoji-sm">🏥</span>
+            <span class="utility-low utility-sm">低</span>
+          </div>
+          <h3>超聲引導下非介入性動脈靜脈瘻狹窄修復：Xilang Loubao 結合標準中醫護理按摩</h3>
+          <p class="journal-source">Annals of vascular surgery</p>
+          <p>本研究評估了一種結合食品級生物活性肽（Xilang Loubao）與標準中醫護理按摩的非介入方案，用於動脈靜脈瘻狹窄的修復，經 Doppler 超聲實時評估，結果顯示該協議在維持血管通暢方面具有安全性與有效性，屬於腎臟醫學與中醫結合領域的創新研究。</p>
+          <div class="card-footer">
+            <span class="tag">中西整合</span><span class="tag">腎臟醫學</span><span class="tag">按摩</span><span class="tag">超聲引導</span><span class="tag">隨機對照試驗</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/42648469/" target="_blank">PubMed →</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="emoji-sm">🦴</span>
+            <span class="utility-high utility-sm">高</span>
+          </div>
+          <h3>傳統中醫穴位按揉結合量身定制太極拳對腰椎椎間盤突患者的臨床效果</h3>
+          <p class="journal-source">Complementary medicine research</p>
+          <p>重複收錄的核心研究，已在 top_picks 中首次呈現，此處僅作備註其臨床實用性與研究設計。</p>
+          <div class="card-footer">
+            <span class="tag">中西整合</span><span class="tag">推拿</span><span class="tag">氣功/太極</span><span class="tag">疼痛管理</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/43122944/" target="_blank">PubMed →</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="emoji-sm">🤖</span>
+            <span class="utility-mid utility-sm">中</span>
+          </div>
+          <h3>傳統中醫知識圖構建與情緒合併高血壓評估研究</h3>
+          <p class="journal-source">JMIR medical informatics</p>
+          <p>重複收錄的核心研究，已在 top_picks 中首次呈現，此處僅作備註其數位化發展。</p>
+          <div class="card-footer">
+            <span class="tag">中西整合</span><span class="tag">文化精神醫學</span><span class="tag">知識圖譜</span><span class="tag">AI醫學</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/43118486/" target="_blank">PubMed →</a>
+          </div>
+        </div></div>
+
+  <div class='topic-section section'><div class='section-title'><span class='section-icon'>📊</span>主題分佈</div>
+            <div class="topic-row">
+              <span class="topic-name">抑鬱症</span>
+              <div class="topic-bar-bg"><div class="topic-bar" style="width:100%"></div></div>
+              <span class="topic-count">4</span>
+            </div>
+            <div class="topic-row">
+              <span class="topic-name">中草藥</span>
+              <div class="topic-bar-bg"><div class="topic-bar" style="width:75%"></div></div>
+              <span class="topic-count">3</span>
+            </div>
+            <div class="topic-row">
+              <span class="topic-name">氣功/太極</span>
+              <div class="topic-bar-bg"><div class="topic-bar" style="width:50%"></div></div>
+              <span class="topic-count">2</span>
+            </div>
+            <div class="topic-row">
+              <span class="topic-name">隨機對照試驗</span>
+              <div class="topic-bar-bg"><div class="topic-bar" style="width:50%"></div></div>
+              <span class="topic-count">2</span>
+            </div>
+            <div class="topic-row">
+              <span class="topic-name">中西整合</span>
+              <div class="topic-bar-bg"><div class="topic-bar" style="width:50%"></div></div>
+              <span class="topic-count">2</span>
+            </div></div>
+
+  <div class='keywords-section section'><div class='section-title'><span class='section-icon'>🏷️</span>關鍵字</div><div class='keywords'><span class="keyword">中草藥</span><span class="keyword">精神醫學</span><span class="keyword">隨機對照試驗</span><span class="keyword">睡眠剝奪</span><span class="keyword">身心介入</span></div></div>
+
+  <div class="links-banner">
+    <a href="https://www.leepsyclinic.com/" class="banner-link" target="_blank">
+      <span class="banner-icon">🏥</span>
+      <span class="banner-name">李政洋身心診所首頁</span>
+      <span class="banner-arrow">→</span>
+    </a>
+    <a href="https://blog.leepsyclinic.com/" class="banner-link" target="_blank">
+      <span class="banner-icon">📬</span>
+      <span class="banner-name">訂閱電子報</span>
+      <span class="banner-arrow">→</span>
+    </a>
+    <a href="https://buymeacoffee.com/CYlee" class="banner-link" target="_blank">
+      <span class="banner-icon">☕</span>
+      <span class="banner-name">Buy Me a Coffee</span>
+      <span class="banner-arrow">→</span>
+    </a>
+  </div>
+
+  <footer>
+    <span>資料來源：PubMed &middot; 分析模型：nvidia/nemotron-3.5-lightning-30b-a3b</span>
+    <span><a href="https://github.com/u8901006/tcm-psychiatry">GitHub</a></span>
+  </footer>
+</div>
+</body>
+</html>
